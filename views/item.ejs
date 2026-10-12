@@ -1,5 +1,15 @@
 <% layout('./layout/page.ejs') %>
 
-<h1><%= title %></h1>
-<img src="<%= picture %>" alt="<%= title %>" style="max-width: 600px; border-radius: 8px;" />
-<h4>Несколько слов о модели Marshall: <%= desc %></h4>
+<div class="card marshall-card p-4">
+  <div class="row g-4 align-items-center">
+    <div class="col-md-6">
+      <img src="<%= picture %>" alt="<%= title %>" class="img-fluid rounded" />
+    </div>
+    <div class="col-md-6">
+      <span class="badge text-bg-warning mb-2">Marshall Heritage</span>
+      <h1 class="marshall-gold mb-3"><%= title %></h1>
+      <p class="fs-5 mb-4"><%= desc %></p>
+      <a href="/" class="btn btn-outline-warning">На главную</a>
+    </div>
+  </div>
+</div>

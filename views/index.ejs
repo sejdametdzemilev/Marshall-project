@@ -1,5 +1,53 @@
 <% layout('./layout/page.ejs') %>
 
-<h1><%= title %></h1>
-<p>Добро пожаловать на сайт компании <%= title %></p>
-<button type="button" class="btn btn-warning">Проверка Bootstrap 5</button>
+<section class="marshall-hero mb-5">
+  <span class="badge text-bg-warning mb-3">С 1962 года · Лондон</span>
+  <h1 class="display-5 fw-bold mb-3"><%= title %></h1>
+  <p class="lead text-secondary-emphasis mb-0">
+    Британская компания, создавшая культовые гитарные усилители, акустические системы и наушники,
+    определившие звучание мировой рок-сцены.
+  </p>
+</section>
+
+<div class="row g-4">
+  <div class="col-md-6 col-lg-3">
+    <div class="card marshall-card h-100">
+      <img src="/images/jcm800.jpg" class="card-img-top" alt="Усилитель JCM800" />
+      <div class="card-body d-flex flex-column">
+        <h5 class="card-title marshall-gold">Усилитель JCM800</h5>
+        <p class="card-text small text-light-emphasis">Легендарная 100-ваттная ламповая голова 1980-х.</p>
+        <a href="/jcm800" class="btn btn-marshall mt-auto">Подробнее</a>
+      </div>
+    </div>
+  </div>
+  <div class="col-md-6 col-lg-3">
+    <div class="card marshall-card h-100">
+      <img src="/images/stanmore.jpg" class="card-img-top" alt="Акустика Stanmore III" />
+      <div class="card-body d-flex flex-column">
+        <h5 class="card-title marshall-gold">Акустика Stanmore III</h5>
+        <p class="card-text small text-light-emphasis">Фирменная домашняя Bluetooth-колонка с латунной панелью.</p>
+        <a href="/stanmore" class="btn btn-marshall mt-auto">Подробнее</a>
+      </div>
+    </div>
+  </div>
+  <div class="col-md-6 col-lg-3">
+    <div class="card marshall-card h-100">
+      <img src="/images/major.jpg" class="card-img-top" alt="Наушники Major IV" />
+      <div class="card-body d-flex flex-column">
+        <h5 class="card-title marshall-gold">Наушники Major IV</h5>
+        <p class="card-text small text-light-emphasis">Культовые накладные наушники с 80+ часами работы.</p>
+        <a href="/major" class="btn btn-marshall mt-auto">Подробнее</a>
+      </div>
+    </div>
+  </div>
+  <div class="col-md-6 col-lg-3">
+    <div class="card marshall-card h-100">
+      <img src="/images/history.jpg" class="card-img-top" alt="Джим Маршалл" />
+      <div class="card-body d-flex flex-column">
+        <h5 class="card-title marshall-gold">Джим Маршалл</h5>
+        <p class="card-text small text-light-emphasis">История основания бренда и мастерской в Лондоне.</p>
+        <a href="/history" class="btn btn-marshall mt-auto">Подробнее</a>
+      </div>
+    </div>
+  </div>
+</div>
