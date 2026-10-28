@@ -1,19 +1,19 @@
 const mongoose = require('mongoose');
 mongoose.connect('mongodb://127.0.0.1:27017/testMongoose2024');
 
-var schema = mongoose.Schema({ name: String });
+var Item = require('./models/item.js').Item;
 
-schema.methods.sound = function() {
-  console.log(this.name + ' звучит мощно!');
-};
+var item = new Item({
+  title: 'Усилитель JCM800',
+  nick: 'jcm800',
+  avatar: '/images/jcm800.jpg',
+  desc: 'Тестовая модель Marshall JCM800'
+});
 
-const Item = mongoose.model('Item', schema);
-
-const amp = new Item({ name: 'Marshall JCM800' });
-amp
+item
   .save()
   .then(() => {
-    amp.sound();
+    console.log('Модель Item успешно сохранена');
     return mongoose.disconnect();
   })
   .catch((err) => {
