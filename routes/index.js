@@ -3,7 +3,9 @@ var router = express.Router();
 
 /* GET home page. */
 router.get('/', function(req, res, next) {
-  res.render('index', { title: 'Marshall Amplification' });
+  res.cookie('greeting', 'Marshall1962').render('index', {
+    title: 'Marshall Amplification'
+  });
 });
 
 module.exports = router;
