@@ -8,14 +8,28 @@
         Введите имя пользователя и пароль. Если такого пользователя ещё нет, он будет создан автоматически.
       </p>
 
-      <form>
+      <form action="/logreg" method="post">
         <div class="mb-3">
           <label for="username" class="form-label">Имя пользователя</label>
-          <input id="username" class="form-control" type="text" placeholder="Введите имя" />
+          <input
+            id="username"
+            class="form-control"
+            type="text"
+            name="username"
+            placeholder="Введите имя"
+            required
+          />
         </div>
         <div class="mb-3">
           <label for="password" class="form-label">Пароль</label>
-          <input id="password" class="form-control" type="password" placeholder="Введите пароль" />
+          <input
+            id="password"
+            class="form-control"
+            type="password"
+            name="password"
+            placeholder="Введите пароль"
+            required
+          />
         </div>
         <div class="d-grid">
           <input class="btn btn-marshall" type="submit" value="Войти" />
