@@ -2,6 +2,13 @@
 
 <section class="marshall-hero mb-5">
   <span class="badge text-bg-warning mb-3">С 1962 года · Лондон</span>
+  <% if (typeof user !== 'undefined' && user) { %>
+    <h2 class="h4 marshall-gold mb-2">Привет, <%= user.username %>!</h2>
+  <% } else { %>
+    <div class="alert alert-warning mb-3">
+      Привет, гость! <a href="/logreg" class="alert-link">Войдите или зарегистрируйтесь</a>, чтобы открыть страницы каталога Marshall.
+    </div>
+  <% } %>
   <h1 class="display-5 fw-bold mb-3"><%= title %></h1>
   <p class="lead text-secondary-emphasis mb-3">
     Британская компания, создавшая культовые гитарные усилители, акустические системы и наушники,
