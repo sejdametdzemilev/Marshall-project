@@ -23,7 +23,10 @@ router.post('/logreg', async function(req, res, next) {
   var password = req.body.password || '';
 
   if (!username || !password) {
-    return res.render('logreg', { title: 'Вход', error: null });
+    return res.render('logreg', {
+      title: 'Вход',
+      error: 'Введите имя пользователя и пароль'
+    });
   }
 
   try {
@@ -39,7 +42,10 @@ router.post('/logreg', async function(req, res, next) {
         req.session.user_id = foundUser._id;
         return res.redirect('/');
       } else {
-        return res.render('logreg', { title: 'Вход', error: null });
+        return res.render('logreg', {
+          title: 'Вход',
+          error: 'Пароль не верный'
+        });
       }
     }
   } catch (err) {

@@ -31,9 +31,12 @@
             required
           />
         </div>
-        <div class="d-grid">
+        <div class="d-grid mb-3">
           <input class="btn btn-marshall" type="submit" value="Войти" />
         </div>
+        <% if (typeof error !== 'undefined' && error) { %>
+          <div class="alert alert-danger mb-0"><%= error %></div>
+        <% } %>
       </form>
     </div>
   </div>
