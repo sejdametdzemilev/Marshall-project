@@ -1,9 +1,10 @@
 var express = require('express');
 var router = express.Router();
 var Item = require('../models/item').Item;
+var checkAuth = require('../middlewares/checkAuth.js');
 
-/* Страница модели Marshall из базы данных */
-router.get('/:nick', async function(req, res, next) {
+/* Страница модели Marshall (только для авторизованных пользователей) */
+router.get('/:nick', checkAuth, async function(req, res, next) {
   try {
     var items = await Item.find({ nick: req.params.nick });
     if (!items.length) {
